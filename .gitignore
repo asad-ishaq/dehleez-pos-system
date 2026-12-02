@@ -1,0 +1,23 @@
+# Local credentials/configuration
+config/database.php
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts
+*.log
+logs/
+tmp/
+cache/
+sessions/
+
+# Local/editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backups and archives
+*.rar
+*.zip
+*.bak
